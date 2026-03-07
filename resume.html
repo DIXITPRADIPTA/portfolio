@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume – Suchismita Swain | Trust & Safety Specialist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f0f4ff;
+            color: #1e1b4b;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .page {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            border-radius: 12px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .resume-header {
+            background: #1e1b4b;
+            color: #fff;
+            padding: 50px 60px;
+            text-align: center;
+        }
+
+        .header-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .header-title {
+            font-size: 1.1rem;
+            font-weight: 400;
+            opacity: 0.9;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+            color: #c7d2fe;
+        }
+
+        .header-contacts {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .content-area {
+            padding: 40px 60px;
+        }
+
+        .section {
+            margin-bottom: 45px;
+        }
+
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #4338ca;
+            border-bottom: 2px solid #eef2ff;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #e0e7ff;
+            margin-left: 15px;
+        }
+
+        .summary-text {
+            font-size: 1.05rem;
+            color: #374151;
+            line-height: 1.8;
+        }
+
+        .experience-item {
+            margin-bottom: 35px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+
+        .exp-company {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #1e1b4b;
+        }
+
+        .exp-date {
+            font-weight: 600;
+            color: #6366f1;
+            background: #eef2ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        .exp-loc-role {
+            font-size: 0.95rem;
+            color: #4b5563;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .bullet-list {
+            list-style: none;
+        }
+
+        .bullet-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 8px;
+            font-size: 1rem;
+            color: #4b5563;
+        }
+
+        .bullet-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #6366f1;
+            font-weight: bold;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background: #f8faff;
+            border: 1px solid #e0e7ff;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            color: #1e1b4b;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skill-tag::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: #6366f1;
+            border-radius: 50%;
+        }
+
+        .edu-cert-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .item-card {
+            background: #fdfdff;
+            border: 1px solid #eef2ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .item-name {
+            font-weight: 800;
+            color: #1e1b4b;
+            font-size: 1rem;
+            margin-bottom: 5px;
+        }
+
+        .item-sub {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .item-val {
+            font-weight: 700;
+            color: #4338ca;
+            font-size: 0.9rem;
+        }
+
+        .declaration-box {
+            background: #f8faff;
+            border: 1px solid #e0e7ff;
+            border-left: 6px solid #1e1b4b;
+            padding: 40px;
+            border-radius: 12px;
+            margin-top: 60px;
+        }
+
+        .declaration-text {
+            font-style: italic;
+            color: #4b5563;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .signature-line {
+            border-top: 2px solid #1e1b4b;
+            display: inline-block;
+            padding-top: 10px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: #1e1b4b;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+
+        .only-print {
+            display: none;
+        }
+
+        .actions {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+
+        .btn-back {
+            background: #fff;
+            color: #1e1b4b;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-print {
+            background: #6366f1;
+            color: #fff;
+            box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+
+            .page {
+                box-shadow: none;
+                border-radius: 0;
+                max-width: 100%;
+                width: 100%;
+                border: none;
+            }
+
+            .actions {
+                display: none;
+            }
+
+            .resume-header {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .exp-date {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .content-area {
+                padding: 40px 60px;
+            }
+
+            .only-print {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="actions">
+        <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+        <button class="btn btn-print" onclick="window.print()">⎙ Print / Save PDF</button>
+    </div>
+
+    <div class="page">
+        <!-- Page 1 Header -->
+        <header class="resume-header">
+            <h1 class="header-name">Suchismita Swain</h1>
+            <p class="header-title">Trust & Safety Specialist | Content Moderator | Editorial Quality Analyst</p>
+            <div class="header-contacts">
+                <div class="contact-item">✉ suchismitajuli@gmail.com</div>
+                <div class="contact-item">📍 Hyderabad, Telangana, India</div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <!-- Professional Summary -->
+            <section class="section">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="summary-text">
+                    Dedicated Trust & Safety professional with 3+ years of experience in content moderation, editorial
+                    quality management, and policy enforcement. Currently at Wipro moderating high‑volume user‑generated
+                    content for global platforms with 95%+ quality accuracy under strict SLAs. Background in
+                    Biotechnology combined with editorial and trust & safety expertise enables precise, context‑aware
+                    decisions to protect users and maintain platform integrity.
+                </p>
+            </section>
+
+            <!-- Work Experience -->
+            <section class="section">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <h3 class="exp-company">Wipro – Associate Content Moderator</h3>
+                        <span class="exp-date">Aug 2024 – Present</span>
+                    </div>
+                    <p class="exp-loc-role">Hyderabad, Telangana, India</p>
+                    <ul class="bullet-list">
+                        <li>Moderated high‑volume user‑generated content (text, images, videos, audio) for global
+                            platforms.</li>
+                        <li>Enforced community guidelines and removed hate speech, harassment, misinformation, and spam.
+                        </li>
+                        <li>Maintained 95%+ quality scores under strict SLA requirements.</li>
+                        <li>Flagged, escalated, and removed violating content to maintain a safe and inclusive platform.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <h3 class="exp-company">Omics International Pvt Ltd – Assistant Managing Editor</h3>
+                        <span class="exp-date">Nov 2022 – Jul 2024</span>
+                    </div>
+                    <p class="exp-loc-role">Hyderabad</p>
+                    <ul class="bullet-list">
+                        <li>Managed end‑to‑end editorial workflows for peer‑reviewed scientific journal publications.
+                        </li>
+                        <li>Proofread and edited scientific manuscripts ensuring accuracy and clarity.</li>
+                        <li>Collaborated with authors, reviewers, and internal teams for timely publications.</li>
+                        <li>Developed and refined editorial guidelines to improve content quality and consistency.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Core Skills -->
+            <section class="section">
+                <h2 class="section-title">Core Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-tag">Content Moderation</div>
+                    <div class="skill-tag">Policy Enforcement</div>
+                    <div class="skill-tag">Trust & Safety Operations</div>
+                    <div class="skill-tag">Risk Assessment</div>
+                    <div class="skill-tag">Sensitive Content Review</div>
+                    <div class="skill-tag">Editorial Review</div>
+                    <div class="skill-tag">Proofreading</div>
+                    <div class="skill-tag">Analytical Decision Making</div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Page 2 Starts -->
+        <div class="page-break"></div>
+        <div class="only-print" style="height: 50px;"></div>
+
+        <main class="content-area">
+            <!-- Education & Certification -->
+            <div class="section">
+                <h2 class="section-title">Education & Certification</h2>
+                <div class="edu-cert-grid">
+                    <div class="item-card">
+                        <h3 class="item-name">M.Sc Biotechnology</h3>
+                        <p class="item-sub">Berhampur University</p>
+                        <p class="item-val">77.41%</p>
+                    </div>
+                    <div class="item-card">
+                        <h3 class="item-name">B.Sc Botany</h3>
+                        <p class="item-sub">Nigamananda Mahila Mahavidyalaya</p>
+                        <p class="item-val">74.67%</p>
+                    </div>
+                    <div class="item-card" style="grid-column: span 2; margin-top: 15px;">
+                        <h3 class="item-name">PGDCA</h3>
+                        <p class="item-sub">Post Graduate Diploma in Computer Applications</p>
+                        <p class="item-val">Grade A</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional Recognition -->
+            <section class="section">
+                <h2 class="section-title">Professional Recognition</h2>
+                <ul class="bullet-list">
+                    <li><strong>Operations Excellence Award</strong> – Multi‑time recipient at Wipro.</li>
+                    <li><strong>Best Employee Award</strong> – Recognized for outstanding contribution and leadership at
+                        Wipro.</li>
+                    <li><strong>Inspiring Performance</strong> – Recognition for dedication to trust & safety operations
+                        at Wipro.</li>
+                    <li><strong>Habit Flagbearer</strong> – Award for building trust and upholding organizational values
+                        at Wipro.</li>
+                    <li><strong>Star of the Month</strong> – Monthly performance leader in content moderation at Wipro.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Declaration -->
+            <section class="section" style="margin-top: 80px;">
+                <div class="declaration-box">
+                    <h2 class="section-title" style="border:none; margin-bottom: 10px;">Declaration</h2>
+                    <p class="declaration-text">
+                        I hereby declare that all the information provided above is true, complete, and correct to the
+                        best of my knowledge and belief.
+                    </p>
+                    <div class="signature-line">
+                        Suchismita Swain
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
